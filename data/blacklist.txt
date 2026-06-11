@@ -1,0 +1,36 @@
+# Known Phishing Domains Blacklist
+# Lines starting with # are comments
+
+# Common phishing domains
+phishing-site.com
+fake-bank.net
+secure-login-update.org
+paypal-verification.com
+amazon-security.net
+microsoft-update.org
+apple-id-verification.com
+facebook-security.net
+google-account-recovery.com
+banking-secure.org
+crypto-wallet-recovery.com
+netflix-payment-update.net
+
+# Typosquatting examples
+paypa1.com
+g00gle.com
+facebok.com
+amazom.com
+micr0soft.com
+app1e.com
+netf1ix.com
+yah00.com
+
+# Suspicious domains with common patterns
+secure-banking123.com
+login-verification.org
+account-suspended.net
+urgent-security-alert.com
+verify-account-now.org
+payment-problem.net
+security-department.com
+customer-service-online.org
