@@ -15,7 +15,7 @@ banking-secure.org
 crypto-wallet-recovery.com
 netflix-payment-update.net
 
-# Typosquatting examples
+# Typosquatting examples - Character substitution
 paypa1.com
 g00gle.com
 facebok.com
@@ -24,8 +24,38 @@ micr0soft.com
 app1e.com
 netf1ix.com
 yah00.com
+goog1e.com
+microsooft.com
+paypaI.com
+facebo0k.com
 
-# Suspicious domains with common patterns
+# Typosquatting examples - Missing/extra characters
+gogle.com
+fcebook.com
+amazn.com
+microoft.com
+applee.com
+googlle.com
+paypayl.com
+netflixx.com
+
+# Homograph attacks (visually similar characters)
+аpple.com
+gοοgle.com
+miсrosoft.com
+facebοοk.com
+
+# Phishing with legitimate-sounding names
+secure-paypal.com
+paypal-secure.com
+amazon-login.com
+microsoft-security.com
+apple-support.com
+google-verification.com
+facebook-help.com
+netflix-billing.com
+
+# Banking phishing
 secure-banking123.com
 login-verification.org
 account-suspended.net
@@ -34,3 +64,41 @@ verify-account-now.org
 payment-problem.net
 security-department.com
 customer-service-online.org
+bank-security-alert.com
+account-verification-required.net
+immediate-action-needed.org
+
+# Cryptocurrency phishing
+crypto-wallet-recovery.com
+binance-security.net
+coinbase-verification.com
+blockchain-support.org
+bitcoin-recovery.net
+metamask-support.com
+
+# Shopping/E-commerce phishing
+amazon-prizes.com
+flipkart-offers.net
+myntra-sale.org
+discount-shopping.com
+limited-time-offer.net
+
+# Tech support scams
+windows-support.net
+apple-tech-support.com
+microsoft-help-desk.org
+computer-virus-removal.com
+tech-support-now.net
+
+# Social media phishing
+instagram-verification.com
+twitter-security.net
+linkedin-account.org
+tiktok-support.com
+
+# Indian specific phishing domains
+paytm-wallet.net
+phonepe-security.com
+sbi-banking.org
+hdfc-secure.net
+icici-login.com
